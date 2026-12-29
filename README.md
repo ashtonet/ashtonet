@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ashtonet.github.io">
+  <a href="https://ashtonet.github.io/#/projects">
     <img src="https://img.shields.io/badge/Portfolio-ashtonet.github.io-6366f1?style=for-the-badge" alt="Portfolio">
   </a>
 </p>
