@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://ashtonet.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-6366f1?style=for-the-badge" alt="Portfolio">
+    <img src="https://img.shields.io/badge/ashtonet.github.io-6366f1?style=for-the-badge" alt="ashtonet.github.io">
   </a>
   <a href="https://ashtonet.github.io/#/projects">
-    <img src="https://img.shields.io/badge/Projects-8b5cf6?style=for-the-badge" alt="Projects">
+    <img src="https://img.shields.io/badge/Portfolio-8b5cf6?style=for-the-badge" alt="Portfolio">
   </a>
 </p>
 
