@@ -1,7 +1,7 @@
 <h2 align="center">Hi, my name is Ashton Thomas</h2>
 
 <p align="center">
-  Software Development Engineer at Amazon (AWS), building large-scale data platforms and AI agent systems. M.S.E. in Computer Engineering (Computer Vision) from the University of Michigan.
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Software+Development+Engineer+at+AWS;Building+large-scale+data+platforms;Building+AI+agent+systems;M.S.E.+in+Computer+Engineering%2C+University+of+Michigan" alt="Typing SVG">
 </p>
 
 <p align="center">
