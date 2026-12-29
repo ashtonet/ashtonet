@@ -1,7 +1,7 @@
 <h2 align="center">Hi, my name is Ashton Thomas</h2>
 
 <p align="center">
-  Software Development Engineer at Amazon (AWS), building large-scale data platforms and AI agent systems. Currently pursuing an M.S.E. in Computer Engineering (Computer Vision) at the University of Michigan.
+  Software Development Engineer at Amazon (AWS), building large-scale data platforms and AI agent systems. M.S.E. in Computer Engineering (Computer Vision) from the University of Michigan.
 </p>
 
 <p align="center">
