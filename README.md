@@ -25,6 +25,12 @@
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 </p>
 
+<h2 align="center"> Featured Projects 🚀 </h2>
+
+- **[geoguessr-ai](https://github.com/ashtonet/geoguessr-ai)** — Computer vision model that guesses a U.S. location from a street-view image; fine-tuned a modified ResNet-50 on 61,000 images, reaching ~90% state-level accuracy.
+- **[invariant-learning-experiments](https://github.com/ashtonet/invariant-learning-experiments)** — Compared ERM, IRM, and IRM-Games under distribution shift using hand-written NumPy gradients, on Colored MNIST, synthetic data, and real stock data.
+- **[virtual-memory-pager](https://github.com/ashtonet/virtual-memory-pager)** — A virtual memory pager with page faults, copy-on-write, swap, and clock replacement, plus a threaded file server with shared/exclusive locks.
+
 <h2 align="center"> Contact 📫 </h2>
 
 <p align="center">
